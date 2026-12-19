@@ -1,10 +1,6 @@
-<h1>
 <p align="center">
-   <img src="https://raw.githubusercontent.com/Beskar-Libraries/Beskar.Markdown/master/Resources/logo.png" alt="Logo" width="256" />
-   <br />
-   Beskar.Markdown
+   <img src="https://raw.githubusercontent.com/Beskar-Libraries/Beskar.Markdown/master/Resources/banner.png" alt="Beskar.Markdown" width="100%" />
 </p>
-</h1>
 <p align="center">
    Fast, <code>.NET 11</code> native, high-performance, low-allocation Markdown parser and HTML renderer.<br/>
    Built for modern <code>C#</code> with <code>Span&lt;T&gt;</code>, zero-copy parsing, AST extensions, and template variables.<br/>
